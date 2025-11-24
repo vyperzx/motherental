@@ -6,5 +6,5 @@ export interface Room {
   size: string;
   amenities: string[];
   available: boolean;
-  image: string;
+  images: string[];
 }

@@ -1,5 +1,12 @@
 import Image from "next/image";
 import { Room } from "@/types/room";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 
 interface RoomCardProps {
   room: Room;
@@ -9,18 +16,28 @@ export default function RoomCard({ room }: RoomCardProps) {
   return (
     <div className="bg-white dark:bg-gray-800 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
       <div className="relative h-48">
-        <Image
-          src={room.image}
-          alt={room.title}
-          fill
-          className="object-cover"
-        />
+        <Carousel className="w-full h-full">
+          <CarouselContent>
+            {room.images.map((image, index) => (
+              <CarouselItem key={index} className="relative h-48">
+                <Image
+                  src={image}
+                  alt={`${room.title} - Image ${index + 1}`}
+                  fill
+                  className="object-cover"
+                />
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="left-2" />
+          <CarouselNext className="right-2" />
+        </Carousel>
         {room.available ? (
-          <span className="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+          <span className="absolute top-4 right-4 z-10 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
             Available
           </span>
         ) : (
-          <span className="absolute top-4 right-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+          <span className="absolute top-4 right-4 z-10 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
             Rented
           </span>
         )}

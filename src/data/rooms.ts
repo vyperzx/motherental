@@ -9,7 +9,11 @@ export const rooms: Room[] = [
     size: "12 m²",
     amenities: ["WiFi", "Furnished", "Shared Bathroom", "Heating"],
     available: true,
-    image: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&auto=format&fit=crop&q=60",
+    images: [
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=800&auto=format&fit=crop&q=60"
+    ],
   },
   {
     id: 2,
@@ -19,7 +23,11 @@ export const rooms: Room[] = [
     size: "18 m²",
     amenities: ["WiFi", "Furnished", "Private Bathroom", "Heating", "Balcony"],
     available: true,
-    image: "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&auto=format&fit=crop&q=60",
+    images: [
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&auto=format&fit=crop&q=60"
+    ],
   },
   {
     id: 3,
@@ -29,6 +37,10 @@ export const rooms: Room[] = [
     size: "20 m²",
     amenities: ["WiFi", "Furnished", "Private Bathroom", "Heating", "AC", "Desk"],
     available: true,
-    image: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&auto=format&fit=crop&q=60",
+    images: [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800&auto=format&fit=crop&q=60"
+    ],
   },
 ];
