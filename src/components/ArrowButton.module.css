@@ -1,0 +1,26 @@
+.arrow {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #a5142f;
+  color: #fff;
+  outline: 2px dashed #fff;
+  outline-offset: -6px;
+}
+.arrow:hover { background: #c92b46; }
+.arrow:disabled { opacity: 0.35; }
+.arrow svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (max-width: 760px) {
+  .arrow { width: 44px; height: 44px; }
+}

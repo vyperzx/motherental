@@ -1,46 +1,32 @@
-import { Room } from '@/types/room';
+import { inBothLanguages } from "@/lib/language";
+import type { Room } from "@/types/room";
 
-export const rooms: Room[] = [
+// Descriptions and sizes are hidden for now: remove the "//" in front of one to show it again. Check the sizes first.
+export const rooms = inBothLanguages<Room[]>((t) => [
   {
     id: 1,
-    title: "Cozy Single Room",
-    description: "Perfect for students or young professionals. Bright and comfortable with all essential amenities.",
-    price: 450,
-    size: "12 m²",
-    amenities: ["WiFi", "Furnished", "Shared Bathroom", "Heating"],
+    title: t("Room 1", "Bilik 1"),
+    titleLines: [t("Room 1", "Bilik 1")],
+    // description: t("Furnished with a single bed, a two-door wardrobe and a small shelf.", "Lengkap dengan katil bujang, almari dua pintu dan rak kecil."),
+    price: 500,
+    // size: "12 m²",
+    amenities: [t("Up to 2 people", "Maksimum 2 orang"), t("furnished", "berperabot"), t("ceiling fan", "kipas siling"), t("shared bathroom", "bilik air kongsi")],
     available: true,
-    images: [
-      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&auto=format&fit=crop&q=60",
-      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&auto=format&fit=crop&q=60",
-      "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=800&auto=format&fit=crop&q=60"
-    ],
+    photos: [{ src: "/photos/room1.jpeg", alt: t("Single bed, open shelf and dark wardrobe in a white room", "Katil bujang, rak terbuka dan almari gelap di dalam bilik putih") }],
+    art: "singleBed",
+    cloth: "#f9ccd5",
   },
   {
     id: 2,
-    title: "Spacious Double Room",
-    description: "Large room with plenty of natural light, ideal for couples or those needing extra space.",
-    price: 650,
-    size: "18 m²",
-    amenities: ["WiFi", "Furnished", "Private Bathroom", "Heating", "Balcony"],
+    title: t("Room 2", "Bilik 2"),
+    titleLines: [t("Room 2", "Bilik 2")],
+    // description: t("An empty room with plain walls and a tiled floor, ready for your own furniture.", "Bilik tanpa perabot dengan dinding putih dan lantai berjubin, sedia untuk perabot anda sendiri."),
+    price: 500,
+    // size: "18 m²",
+    amenities: [t("Up to 2 people", "Maksimum 2 orang"), t("unfurnished", "tanpa perabot"), t("ceiling fan", "kipas siling"), t("shared bathroom", "bilik air kongsi")],
     available: true,
-    images: [
-      "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&auto=format&fit=crop&q=60",
-      "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&auto=format&fit=crop&q=60",
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&auto=format&fit=crop&q=60"
-    ],
+    photos: [{ src: "/photos/room2-cropped.jpeg", alt: t("Empty white room with a ceiling fan and tiled floor", "Bilik putih kosong dengan kipas siling dan lantai berjubin"), focus: "50% 0%" }],
+    art: "doubleBed",
+    cloth: "#ffdc85",
   },
-  {
-    id: 3,
-    title: "Premium En-Suite Room",
-    description: "Luxury room with private bathroom and modern amenities. Perfect for professionals.",
-    price: 800,
-    size: "20 m²",
-    amenities: ["WiFi", "Furnished", "Private Bathroom", "Heating", "AC", "Desk"],
-    available: true,
-    images: [
-      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&auto=format&fit=crop&q=60",
-      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&auto=format&fit=crop&q=60",
-      "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800&auto=format&fit=crop&q=60"
-    ],
-  },
-];
+]);

@@ -1,0 +1,52 @@
+.panel {
+  --red: #a5142f;
+  position: relative;
+  padding: clamp(26px, 4vw, 44px);
+  background: #fff;
+  color: #43101c;
+  font-size: 18px;
+  line-height: 1.45;
+}
+.panel::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 2px dashed #c92b46;
+  pointer-events: none;
+}
+.panel h2 { margin-bottom: 10px; padding-right: 40px; font-size: clamp(30px, 4vw, 42px); font-weight: 700; line-height: 1.05; color: var(--red); }
+.panel :focus-visible { outline: 3px solid #2f7048; outline-offset: 3px; }
+.panel details + details { border-top: 2px dashed #a5142f55; }
+.panel summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--red);
+  cursor: pointer;
+  list-style: none;
+}
+.panel summary::-webkit-details-marker { display: none; }
+/* a plus sign that turns into a cross-stitch when the answer is open */
+.panel summary::after {
+  content: "";
+  flex: none;
+  width: 18px;
+  height: 18px;
+  rotate: 45deg;
+  background:
+    linear-gradient(var(--red), var(--red)) center / 100% 4px no-repeat,
+    linear-gradient(var(--red), var(--red)) center / 4px 100% no-repeat;
+  transition: rotate 0.2s;
+}
+.panel details:not([open]) summary::after { rotate: 0deg; }
+.panel details p { max-width: 34em; padding: 0 34px 16px 0; }
+.footer { margin-top: 10px; font-size: 16px; }
+.footer a { text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) {
+  .panel summary::after { transition: none; }
+}

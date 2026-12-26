@@ -1,21 +1,17 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Averia_Serif_Libre } from "next/font/google";
 import "./globals.css";
-import { ThemeProvider } from "@/components/theme-provider";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const averia = Averia_Serif_Libre({
+  variable: "--font-averia",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: ["400", "700"],
 });
 
 export const metadata: Metadata = {
-  title: "Mother Rental - Find Your Perfect Room",
-  description: "Browse our selection of comfortable and affordable rental rooms",
+  // The title is set in HoopGallery, because it changes with the language.
+  description:
+    "Rooms for single women, five minutes' walk from LRT Damai. RM 500 a month per room.",
 };
 
 export default function RootLayout({
@@ -25,18 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange
-        >
-          {children}
-        </ThemeProvider>
-      </body>
+      <body className={`${averia.variable} font-serif antialiased`}>{children}</body>
     </html>
   );
 }

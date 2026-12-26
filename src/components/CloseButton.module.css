@@ -1,0 +1,17 @@
+/* Takes up no height, so the panel below starts at the top of the dialog */
+.corner { position: sticky; top: 0; z-index: 1; display: flex; justify-content: flex-end; height: 0; }
+.close {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 18px 18px 0 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #a5142f;
+  cursor: pointer;
+}
+.close:hover { background: #fde9ec; }
+.close:focus-visible { outline: 3px solid #2f7048; outline-offset: -3px; }
+.close svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 3.5; stroke-linecap: round; }
