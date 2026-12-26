@@ -1,4 +1,4 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<img width="757" height="858" alt="Screenshot 2026-12-16 at 9 39 05 PM" src="https://github.com/user-attachments/assets/8160fa1b-8c4d-4519-aacc-97472efa7611" />This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
 
@@ -13,6 +13,9 @@ pnpm dev
 # or
 bun dev
 ```
+
+<img width="1464" height="842" alt="Screenshot 2026-12-26 at 6 38 39 PM" src="https://github.com/user-attachments/assets/febae3e8-6e13-426c-bc83-512d680e0c90" />
+
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
