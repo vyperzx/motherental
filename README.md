@@ -1,4 +1,4 @@
-<img width="757" height="858" alt="Screenshot 2026-12-16 at 9 39 05 PM" src="https://github.com/user-attachments/assets/8160fa1b-8c4d-4519-aacc-97472efa7611" />This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
 
